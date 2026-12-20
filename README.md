@@ -2,14 +2,18 @@
 
 Senior Software Engineer at Nucleus Software, working on platform engineering,
 CI/CD and distributed systems. I run an air-gapped OpenShift developer platform
-and build the pipelines and tooling teams use to ship on it.
+and build the offline-capable GitLab pipelines and tooling teams use to ship on it.
 
-## What I work on
+## Tech stack
 
-- **Platform:** OpenShift, Helm, Harbor, Keycloak (LDAP/OIDC SSO), Artifact Keeper (Nexus alternative)
-- **CI/CD:** GitLab pipelines for Quarkus and Spring Boot microservices, offline-capable builds
-- **Data and messaging:** PostgreSQL, Kafka, Valkey, ClickHouse, MinIO, SeaweedFS
-- **Languages:** Java, Python, Bash (Learning Rust as well!)
+| | |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,go,python,bash,rust" height="40" alt="Java, Go, Python, Bash, Rust"><br>Learning Rust as well! |
+| **Platform & DevOps** | <img src="https://skillicons.dev/icons?i=kubernetes,openshift,docker,gitlab,jenkins,linux,git,maven,gradle" height="40" alt="Kubernetes, OpenShift, Docker, GitLab, Jenkins, Linux, Git, Maven, Gradle"><br>Helm · Harbor · Keycloak (LDAP/OIDC SSO) · Artifact Keeper · Trivy |
+| **Backend** | <img src="https://skillicons.dev/icons?i=spring,flask,fastapi" height="40" alt="Spring, Flask, FastAPI"><br>Quarkus · Apache Camel |
+| **Data & messaging** | <img src="https://skillicons.dev/icons?i=kafka,postgres,redis,mongodb" height="40" alt="Kafka, PostgreSQL, Redis, MongoDB"><br>Valkey · ClickHouse · MinIO · SeaweedFS · Milvus |
+| **Observability** | <img src="https://skillicons.dev/icons?i=grafana" height="40" alt="Grafana"><br>OpenSearch · OpenTelemetry |
+| **Homelab** | <img src="https://skillicons.dev/icons?i=arch,raspberrypi" height="40" alt="Arch Linux, Raspberry Pi"><br>Hyprland · Immich · Nextcloud |
 
 ## Open source contributions
 
@@ -29,4 +33,4 @@ and build the pipelines and tooling teams use to ship on it.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/akshatvikramsingh0208/) · akshatvikramsingh@gmail.com
+[LinkedIn](https://www.linkedin.com/in/akshatvikramsingh0208/) · [akshatvikramsingh@gmail.com](mailto:akshatvikramsingh@gmail.com)
