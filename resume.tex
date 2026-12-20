@@ -1,5 +1,4 @@
 \documentclass[letterpaper,11pt]{article}
-\usepackage[empty]{fullpage}
 \usepackage{iftex}
 \ifPDFTeX
   \usepackage[T1]{fontenc}
@@ -7,49 +6,46 @@
   \input{glyphtounicode}
   \pdfgentounicode=1 % ATS: map glyphs to Unicode so text extracts cleanly
 \fi
-\usepackage{lmodern}
+\usepackage{XCharter}
+\usepackage[margin=0.5in,top=0.45in,bottom=0.45in]{geometry}
 \usepackage{titlesec}
-\usepackage[usenames,dvipsnames]{color}
+\usepackage{xcolor}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
 \usepackage[english]{babel}
-\usepackage{tabularx}
 
 \pagestyle{empty}
-
-% Margins
-\addtolength{\oddsidemargin}{-0.5in}
-\addtolength{\evensidemargin}{-0.5in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{1.0in}
-
 \urlstyle{same}
 \raggedbottom
 \raggedright
+\setlength{\parindent}{0pt}
 \setlength{\tabcolsep}{0in}
 
-% Section headings
-\titleformat{\section}{
-  \vspace{-8pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+% Body text for bullets: 10.5pt
+\newcommand{\bodysize}{\fontsize{10.5pt}{12.6pt}\selectfont}
+
+% Section headings: small caps with a rule
+\titleformat{\section}{\large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{6pt}{3pt}
 
 %-------------------------
 % Custom commands
-\newcommand{\resumeItem}[1]{\item\small{#1}\vspace{-2pt}}
+\newcommand{\resumeItem}[1]{\item{\bodysize #1}}
 
 \newcommand{\resumeSubheading}[4]{
-  \vspace{-2pt}\item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & \small #2 \\
-      \textit{\small #3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-3pt}
+  \item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\bodysize #3} & \textit{\bodysize #4} \\
+    \end{tabular*}
 }
 
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, topsep=0pt, partopsep=0pt]}
+\setlist{nosep}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.1in, label={}, itemsep=3pt]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[topsep=0pt, partopsep=0pt]}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.22in, label={\textbullet}, itemsep=1.5pt, topsep=1pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+\newcommand{\resumeGroup}[1]{\item[] \hspace{-0.22in}\textit{\textbf{\bodysize #1}}}
 
 %-------------------------------------------
 \begin{document}
@@ -62,48 +58,39 @@
 \IfFileExists{private.tex}{\input{private.tex}}{}
 
 \begin{center}
-    {\Huge \scshape Akshat Vikram Singh} \\ \vspace{3pt}
-    \small Senior Software Engineer \,|\, Platform Engineering, DevOps \& Backend \\ \vspace{2pt}
+    {\LARGE \textbf{Akshat Vikram Singh}} \\[3pt]
+    Senior Software Engineer \,|\, Platform Engineering, DevOps, Backend \& GenAI \\[2pt]
     \small \phone
     \href{mailto:akshatvikramsingh@gmail.com}{akshatvikramsingh@gmail.com} \,|\,
     \href{https://www.linkedin.com/in/akshatvikramsingh0208/}{linkedin.com/in/akshatvikramsingh0208} \,|\,
     \href{https://github.com/AkshatIIITD}{github.com/AkshatIIITD}
 \end{center}
-\vspace{-12pt}
-
-%-----------SUMMARY-----------
-\section{Summary}
-\small{Senior software engineer with 2.5 years building an \textbf{air-gapped OpenShift} developer platform, \textbf{GitLab CI/CD} pipelines and event-driven \textbf{Spring Boot}/\textbf{Kafka} microservices, and shipping \textbf{GenAI (RAG)} features to production. Open-source \textbf{Helm} chart contributor; uses AI coding agents daily.}
-\vspace{-4pt}
+\vspace{-10pt}
 
 %-----------EXPERIENCE-----------
 \section{Experience}
   \resumeSubHeadingListStart
 
-\vspace{-2pt}\item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{\href{https://www.nucleussoftware.com/}{Nucleus Software Exports Ltd.}} & \small Noida, India \\
-      \textit{\small Senior Software Engineer, Build Engineering R\&D} & \textit{\small Jul 2026 -- Present} \\
-      \textit{\small Software Engineer, Build Engineering R\&D} & \textit{\small Jul 2024 -- Jun 2026} \\
-    \end{tabular*}\vspace{-2pt}
+  \item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\href{https://www.nucleussoftware.com/}{Nucleus Software Exports Ltd.}} & Noida, India \\
+      \textit{\bodysize Senior Software Engineer, Build Engineering R\&D} & \textit{\bodysize Jul 2026 -- Present} \\
+      \textit{\bodysize Software Engineer, Build Engineering R\&D} & \textit{\bodysize Jul 2024 -- Jun 2026} \\
+    \end{tabular*}
 
       \resumeItemListStart
 
-        \item[] \textbf{\textit{Platform \& DevOps}}
-        \vspace{-3pt}
+        \resumeGroup{Platform \& DevOps}
         \resumeItem{Architected an \textbf{air-gapped OpenShift} platform: Keycloak OIDC SSO, Harbor, Artifact Keeper, MinIO, Milvus, PostgreSQL, MongoDB, Valkey, and OpenSearch/Logstash/Grafana observability.}
         \resumeItem{Built a \textbf{DevSecOps} ingestion pipeline for an air-gapped npm registry (Verdaccio): a Redis-queued worker fetches packages, checks licenses recursively and runs \textbf{Trivy} scans before publishing.}
         \resumeItem{Deployed \textbf{OpenMeter} for API metering and billing on \textbf{ClickHouse}, with Kafka, Redis, Svix and Go sink workers.}
         \resumeItem{Made offline builds work for \textbf{Appx} (low-code mobile app generator) with a local UnPub mirror of pub.dev for Dart and Artifact Keeper for Gradle, inside a version-pinned Docker image (Flutter, Java, Android SDK/NDK).}
         \resumeItem{Built \textbf{GitLab CI/CD} pipelines and automated deployments for \textbf{AskNucleus}, a GenAI RAG chatbot on Milvus, keeping its microservices and Kafka streams highly available.}
 
-        \vspace{3pt}
-
-        \item[] \textbf{\textit{Product Engineering: Adaptive Integrator}}
-        \vspace{-3pt}
+        \resumeGroup{Product Engineering: Adaptive Integrator}
         \resumeItem{Led a 9-member team building \textbf{Adaptive Integrator}, a low-code microservices platform for FinnOne Neo that visually maps and tests APIs and webhooks, cutting integration time from \textbf{weeks to hours}.}
         \resumeItem{Designed an \textbf{event-driven architecture} that cut service dependencies \textbf{50\%} and raised core throughput \textbf{500\%}.}
-        \resumeItem{Built \textbf{Spring Boot} APIs (OAuth 2.0) and \textbf{Kafka} streams for \textbf{10,000+} daily requests, with \textbf{RAG}-assisted mapping.}
+        \resumeItem{Built \textbf{Spring Boot} REST APIs (OAuth 2.0) and \textbf{Kafka} event streams handling \textbf{10,000+} daily requests, with \textbf{RAG}-assisted, drag-and-drop data transformations.}
         \resumeItem{Built an \textbf{LLM-driven} Groovy execution engine, using prompt engineering and LLM API integration to generate edge-case API transformations, reducing manual configuration effort by \textbf{70\%}.}
 
       \resumeItemListEnd
@@ -111,7 +98,6 @@
 \resumeSubheading
     {\href{https://carpl.ai/}{CARPL.ai}}{New Delhi, India}
     {Software Engineer Intern}{May 2023 -- Jul 2023}
-    \vspace{-2pt}
     \resumeItemListStart
         \resumeItem{Built \textbf{15+ Flask REST APIs} serving CheXpert AI models over MySQL and MinIO, processing \textbf{1 TB+} of medical records and reducing prediction latency by \textbf{25\%}.}
         \resumeItem{Deployed \textbf{5+ microservices} on \textbf{Docker} and \textbf{Kubernetes} at \textbf{99.9\% uptime}.}
@@ -122,25 +108,24 @@
 
 %-----------OPEN SOURCE-----------
 \section{Open Source}
-\resumeSubHeadingListStart
+\resumeItemListStart
   \resumeItem{\textbf{Grafana community Helm charts} (\href{https://github.com/grafana-community/helm-charts/pull/1114}{\#1114}): fixed tempo-distributed rendering only the last enabled route.}
   \resumeItem{\textbf{CloudPirates Helm charts} (\href{https://github.com/CloudPirates-io/helm-charts/pull/1975}{\#1975}, \href{https://github.com/CloudPirates-io/helm-charts/pull/1776}{\#1776}): Keycloak ingress-class option; PostgreSQL sidecars.}
   \resumeItem{\textbf{SeaweedFS} (\href{https://github.com/seaweedfs/seaweedfs/pull/12240}{\#12240}): Helm worker resources. \textbf{AtlasMap} (\href{https://github.com/atlasmap/atlasmap/pull/4640}{\#4640}, in review): Camel 4.9 support.}
-\resumeSubHeadingListEnd
-\vspace{-4pt}
+\resumeItemListEnd
 
 %-----------SKILLS-----------
 \section{Skills}
-\begin{itemize}[leftmargin=0.15in, label={}, topsep=0pt, partopsep=0pt]
-  \small{\item{
+\begin{itemize}[leftmargin=0.1in, label={}]
+  \bodysize{\item{
     \textbf{DevOps \& Platform}{: Kubernetes, OpenShift, Helm, Docker, GitLab CI/CD, Jenkins, Harbor, Keycloak, Trivy, Linux} \\
     \textbf{AI \& LLM}{: RAG, Milvus (vector DB), prompt engineering, LLM API integration, AI coding agents (Claude Code)} \\
     \textbf{Data \& Messaging}{: Kafka, PostgreSQL, MySQL, MongoDB, Valkey/Redis, ClickHouse, MinIO} \\
     \textbf{Backend \& Observability}{: Spring Boot, Quarkus, Camel, Flask, FastAPI, OpenSearch, Grafana, OpenTelemetry} \\
-    \textbf{Languages}{: Java, Python, Go, SQL, Bash, Groovy \quad \textbf{Practices:} event-driven architecture, DDD, distributed systems}
+    \textbf{Languages}{: Java, Python, Go, SQL, Bash, Groovy} \\
+    \textbf{Practices}{: Event-driven architecture, domain-driven design, distributed systems, high availability}
 }}
 \end{itemize}
-\vspace{-6pt}
 
 %-----------EDUCATION-----------
 \section{Education}
@@ -155,8 +140,8 @@
 
 %-----------AWARDS-----------
 \section{Awards}
-\resumeSubHeadingListStart
+\resumeItemListStart
   \resumeItem{\textbf{\href{https://drive.google.com/file/d/1q5fxMMrLCiWXf9IQ1kipnQJvMX2fj55p/view?usp=sharing}{Best Demo Award (1st Runner-Up)}}, IEEE COMSNETS 2024 \,|\, \textbf{\href{https://drive.google.com/file/d/1WJQw5PadaWcPc-IaMqSDuFQvw1fLl95K/view?usp=drive_link}{Dean's Award}} for R\&D, IIIT-D 2022--23}
-\resumeSubHeadingListEnd
+\resumeItemListEnd
 
 \end{document}
