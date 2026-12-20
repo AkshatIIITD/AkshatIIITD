@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-label="Akshat Vikram Singh. Senior Software Engineer: platform engineering, DevOps and CI/CD. Air-gapped OpenShift platforms, open-source Helm chart contributor.">
+<style>
+.t{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.n{animation:in .6s cubic-bezier(.2,.8,.2,1) both}
+.a{animation:fade .4s ease-out both}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.n,.a{animation:none}}
+</style>
+<rect x="1" y="1" width="998" height="298" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+<text class="t" x="56" y="98" font-size="54" font-weight="700" fill="#1f2328">Akshat Vikram Singh</text>
+<text class="t" x="58" y="140" font-size="23" fill="#59636e">Senior Software Engineer · Platform engineering, DevOps and CI/CD</text>
+<text class="t" x="58" y="174" font-size="20" fill="#59636e"><tspan fill="#0d9488" font-weight="600">Air-gapped OpenShift</tspan> platforms · <tspan fill="#2563eb" font-weight="600">Helm</tspan> chart contributor</text>
+<rect x="24" y="200" width="952" height="82" rx="12" fill="none" stroke="#d0d7de" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="842" y="190" width="118" height="20" fill="#ffffff"/>
+<text class="t" x="954" y="205" font-size="13" text-anchor="end" fill="#59636e">air-gapped network</text>
+<g class="n" style="animation-delay:0.25s"><rect x="41" y="214" width="150" height="54" rx="10" fill="#f6f8fa" stroke="#0d9488" stroke-width="2"/><rect x="41" y="214" width="8" height="54" rx="4" fill="#0d9488"/><text class="t" x="63" y="238" font-size="17" font-weight="600" fill="#1f2328">commit</text><text class="t" x="63" y="257" font-size="13" fill="#59636e">GitLab CI</text></g>
+<g class="a" style="animation-delay:0.50s" stroke="#59636e" stroke-width="2" fill="none"><path d="M197 241.0H225"/><path d="M219 236.0L225 241.0L219 246.0"/></g>
+<g class="n" style="animation-delay:0.60s"><rect x="233" y="214" width="150" height="54" rx="10" fill="#f6f8fa" stroke="#2563eb" stroke-width="2"/><rect x="233" y="214" width="8" height="54" rx="4" fill="#2563eb"/><text class="t" x="255" y="238" font-size="17" font-weight="600" fill="#1f2328">build</text><text class="t" x="255" y="257" font-size="13" fill="#59636e">Maven · Gradle</text></g>
+<g class="a" style="animation-delay:0.85s" stroke="#59636e" stroke-width="2" fill="none"><path d="M389 241.0H417"/><path d="M411 236.0L417 241.0L411 246.0"/></g>
+<g class="n" style="animation-delay:0.95s"><rect x="425" y="214" width="150" height="54" rx="10" fill="#f6f8fa" stroke="#b45309" stroke-width="2"/><rect x="425" y="214" width="8" height="54" rx="4" fill="#b45309"/><text class="t" x="447" y="238" font-size="17" font-weight="600" fill="#1f2328">scan</text><text class="t" x="447" y="257" font-size="13" fill="#59636e">Trivy</text></g>
+<g class="a" style="animation-delay:1.20s" stroke="#59636e" stroke-width="2" fill="none"><path d="M581 241.0H609"/><path d="M603 236.0L609 241.0L603 246.0"/></g>
+<g class="n" style="animation-delay:1.30s"><rect x="617" y="214" width="150" height="54" rx="10" fill="#f6f8fa" stroke="#e11d48" stroke-width="2"/><rect x="617" y="214" width="8" height="54" rx="4" fill="#e11d48"/><text class="t" x="639" y="238" font-size="17" font-weight="600" fill="#1f2328">registry</text><text class="t" x="639" y="257" font-size="13" fill="#59636e">Harbor</text></g>
+<g class="a" style="animation-delay:1.55s" stroke="#59636e" stroke-width="2" fill="none"><path d="M773 241.0H801"/><path d="M795 236.0L801 241.0L795 246.0"/></g>
+<g class="n" style="animation-delay:1.65s"><rect x="809" y="214" width="150" height="54" rx="10" fill="#f6f8fa" stroke="#16a34a" stroke-width="2"/><rect x="809" y="214" width="8" height="54" rx="4" fill="#16a34a"/><text class="t" x="831" y="238" font-size="17" font-weight="600" fill="#1f2328">deploy</text><text class="t" x="831" y="257" font-size="13" fill="#59636e">OpenShift</text></g>
+<g class="a" style="animation-delay:1.9s"><circle cx="937" cy="241.0" r="11" fill="#16a34a"/><path d="M932 241.0l3.5 3.5 6.5-7" stroke="#ffffff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
