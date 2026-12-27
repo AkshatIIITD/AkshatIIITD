@@ -84,13 +84,14 @@
         \resumeItem{Architected an \textbf{air-gapped OpenShift} platform: Keycloak OIDC SSO, Harbor, Artifact Keeper, MinIO, Milvus, PostgreSQL, MongoDB, Valkey, and OpenSearch/Logstash/Grafana observability.}
         \resumeItem{Built a \textbf{DevSecOps} ingestion pipeline for an air-gapped npm registry (Verdaccio): a Redis-queued worker fetches packages, checks licenses recursively and runs \textbf{Trivy} scans before publishing.}
         \resumeItem{Deployed \textbf{OpenMeter} for API metering and billing on \textbf{ClickHouse}, with Kafka, Redis, Svix and Go sink workers.}
-        \resumeItem{Made offline builds work for \textbf{Appx} (low-code mobile app generator) with a local UnPub mirror of pub.dev for Dart and Artifact Keeper for Gradle, inside a version-pinned Docker image (Flutter, Java, Android SDK/NDK).}
+        \resumeItem{Enabled offline \textbf{Appx} (mobile app generator) builds: pub.dev mirror, Artifact Keeper and pinned Docker image.}
+        \resumeItem{Wrote \textbf{Helm charts} for Appx and other applications, deployed PostgreSQL and other open-source services via Helm, and containerized frontend modules on \textbf{nginx} with custom configs.}
         \resumeItem{Built \textbf{20+ GitLab CI/CD pipelines} for Quarkus and Spring Boot services, full-stack monorepos and Artifact~Keeper publishing, including deployments for \textbf{AskNucleus}, a GenAI RAG chatbot.}
 
         \resumeGroup{Product Engineering: Adaptive Integrator}
         \resumeItem{Led a 9-member team building \textbf{Adaptive Integrator}, a low-code microservices platform for FinnOne Neo that visually maps and tests APIs and webhooks, cutting integration time from \textbf{weeks to hours}.}
         \resumeItem{Designed an \textbf{event-driven architecture} that cut service dependencies \textbf{50\%} and raised core throughput \textbf{500\%}.}
-        \resumeItem{Built \textbf{Spring Boot} REST APIs (OAuth 2.0) and \textbf{Kafka} event streams handling \textbf{10,000+} daily requests, with \textbf{RAG}-assisted, drag-and-drop data transformations.}
+        \resumeItem{Built \textbf{Spring Boot} APIs (OAuth 2.0) and \textbf{Kafka} streams for \textbf{10,000+} daily requests, with \textbf{RAG}-based mapping.}
         \resumeItem{Built an \textbf{LLM-driven} Groovy execution engine, using prompt engineering and LLM API integration to generate edge-case API transformations, reducing manual configuration effort by \textbf{70\%}.}
 
       \resumeItemListEnd
@@ -119,12 +120,12 @@
 \section{Skills}
 \begin{itemize}[leftmargin=0.1in, label={}]
   \bodysize{\item{
-    \textbf{DevOps \& Platform}{: Kubernetes, OpenShift, Helm, Docker, GitLab CI/CD, Jenkins, Harbor, Keycloak, Trivy, Linux} \\
+    \textbf{DevOps \& Platform}{: Kubernetes, OpenShift, Helm, Docker, nginx, GitLab CI/CD, Jenkins, Harbor, Keycloak, Linux} \\
     \textbf{AI \& LLM}{: RAG, Milvus (vector DB), prompt engineering, LLM API integration, AI coding agents (Claude Code)} \\
     \textbf{Data \& Messaging}{: Kafka, PostgreSQL, MySQL, MongoDB, Valkey/Redis, ClickHouse, MinIO} \\
     \textbf{Backend \& Observability}{: Spring Boot, Quarkus, Camel, Flask, FastAPI, OpenSearch, Grafana, OpenTelemetry} \\
     \textbf{Languages \& Build}{: Java, Python, Go, SQL, Bash, Groovy; Maven, Gradle, npm} \\
-    \textbf{Practices}{: Event-driven architecture, domain-driven design, distributed systems, high availability}
+    \textbf{Practices}{: Infrastructure as Code (Helm), event-driven architecture, DDD, distributed systems, high availability}
 }}
 \end{itemize}
 
